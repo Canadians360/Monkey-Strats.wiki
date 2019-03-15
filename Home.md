@@ -1,1 +1,1 @@
-Welcome to the Monkey-Strats wiki!
+Welcome to the notes wiki!
