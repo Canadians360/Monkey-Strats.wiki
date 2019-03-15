@@ -37,3 +37,4 @@
 * I'd want to find or create areas of chaos/tainted black magic to find the seed, then grow a plant/have an existing one bear fruit
 * I'd want to research a way to enhance the undead effects of the fruit, maybe infusing the plant with the golden waters deeper in the prime. Could also just be learning more about dark/blood magic
 * Walking into a town very wary of outsiders while being totally uncultured, could hit the campaign already off on a wrong foot
+* Probably still ignorant that me pops slaughtered a good chunk of his patients to grow the seed.
