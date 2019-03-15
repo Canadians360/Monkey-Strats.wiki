@@ -3,13 +3,13 @@
 ## Childhood
 * Father was Born with Tiny horns 5 inches
 * Mocked from the front lines father sought new purpose
-* He found some hallucinogens that brought him closer to the prime
+* He found some hallucinogenic plants that brought him closer to the prime
 * He used this spiritual connection to put himself in a shamanistic trance to commune and weave healing magic and ensure our fiercest warriors could fight on
 * Father started to teach me the ways of "dreamwalking" as a youth.
-* They still mocked and shunned him, not as bad though. He thought if he could make his tribes armies truly invincible they would respect them.
+* They still mocked and shunned him, not as bad though. He thought if he could make his tribes armies truly invincible they would respect him.
 * Father got really desperate and wandered into the wilds and got high as all hell and found his way into The Prime
-* There he experienced a feeling he wanted to bring back to his tribe, warriors that did not hunger, that's souls were true and unwavering
-* I found him deep in the woods unconscious, when I woke him he said he had visited The Prime and showed me a pitch black seed given to him by a creature that would bear mystical fruit that would make our warriors strong like he felt while walking in the prime
+* There he experienced a feeling he wanted to bring back to his tribe, warriors that did not hunger, with bolstered souls that were true and unwavering
+* I found him deep in the woods unconscious, when I woke him he said he had visited The Prime and showed me a pitch black seed given to him by a creature that would bear mystical fruit that would make our warriors strong, just like he felt while walking in the prime
 
 
 ## Adolescents
@@ -30,3 +30,10 @@
 * After that night I sought true absolution from death, to become Immortal. 
 * I would raise a real army of such creatures, ones that would obey me as warriors, and as a leader of a vast army that knows not hunger, sleep or wounds... I would slaughter, rule and be judged at the gates worthy.
 * To get there though, I need to seek a certain fruit. To that end I head to Lower Metsar, gate to the Wraithwood.
+
+## Possible Plot Hooks
+* Might have an Angori mighty warrior who survived the incident my father caused who seeks vengeance against me
+* Might run into the creature that tricked my father into using the seed
+* I'd want to find or create areas of chaos/tainted black magic to find the seed, then grow a plant/have an existing one bear fruit
+* I'd want to research a way to enhance the undead effects of the fruit, maybe infusing the plant with the golden waters deeper in the prime. Could also just be learning more about dark/blood magic
+* Walking into a town very wary of outsiders while being totally uncultured, could hit the campaign already off on a wrong foot
